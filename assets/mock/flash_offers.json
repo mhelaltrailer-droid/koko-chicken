@@ -1,0 +1,11 @@
+[
+  {
+    "id": "f1",
+    "titleEn": "Weekend Deal",
+    "titleAr": "عرض نهاية الأسبوع",
+    "imageUrl": "",
+    "originalPrice": 185.0,
+    "discountedPrice": 155.0,
+    "isLive": true
+  }
+]

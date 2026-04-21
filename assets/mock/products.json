@@ -1,0 +1,28 @@
+[
+  {
+    "id": "p1",
+    "nameEn": "Whole Chicken",
+    "nameAr": "دجاجة كاملة",
+    "descriptionEn": "Fresh whole chicken cleaned and ready.",
+    "descriptionAr": "دجاجة طازة كاملة ومنظفة وجاهزة.",
+    "price": 185.0,
+    "salePrice": 169.0,
+    "imageUrl": "",
+    "stock": 45,
+    "category": "whole",
+    "isActive": true
+  },
+  {
+    "id": "p2",
+    "nameEn": "Chicken Breast",
+    "nameAr": "صدور دجاج",
+    "descriptionEn": "Boneless premium breast cuts.",
+    "descriptionAr": "قطع صدور ممتازة بدون عظم.",
+    "price": 210.0,
+    "salePrice": null,
+    "imageUrl": "",
+    "stock": 30,
+    "category": "cuts",
+    "isActive": true
+  }
+]
